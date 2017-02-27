@@ -1,3 +1,16 @@
+**tetra 3.14.48**
+
+     Change Zram compression from LZ4HC to LZ4
+     Linaro-5.3.1-2016.05     
+
+**tetra 3.14.47**
+
+     Backport zram and zsmalloc from 3.15 kernel
+
+**tetra 3.14.46**
+
+     Updated to Linux 3.10.105
+
 **tetra 3.14.45**
 
      Updated zram and zsmalloc
