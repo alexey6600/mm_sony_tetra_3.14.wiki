@@ -1,6 +1,7 @@
 **tetra 3.14.48**
 
      Change Zram compression from LZ4HC to LZ4
+     Some bugs fixed
      Linaro-5.3.1-2016.05     
 
 **tetra 3.14.47**
@@ -14,9 +15,7 @@
 **tetra 3.14.45**
 
      Updated zram and zsmalloc
-
      Updated interactive governor
-
      Defconfig cleanup
 
 
