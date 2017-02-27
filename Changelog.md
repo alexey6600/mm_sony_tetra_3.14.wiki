@@ -2,7 +2,7 @@
 
      Change Zram compression from LZ4HC to LZ4
      Some bugs fixed
-     Linaro-5.3.1-2016.05     
+     Linaro-6.3.1-2017.02     
 
 **tetra 3.14.47**
 
