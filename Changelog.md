@@ -1,3 +1,8 @@
+**tetra 3.14.49**
+
+     Update LZ4 compressor module to a version based on LZ4 v1.7.3
+     Switch to crypto compress API for ZRam
+
 **tetra 3.14.48**
 
      Change Zram compression from LZ4HC to LZ4
