@@ -1,3 +1,8 @@
+**tetra 3.14.50**
+
+     Defconfig changes (turn off unnecessary stuffs)
+     Linaro optimizations in Makefile
+
 **tetra 3.14.49**
 
      Update LZ4 compressor module to a version based on LZ4 v1.7.3
