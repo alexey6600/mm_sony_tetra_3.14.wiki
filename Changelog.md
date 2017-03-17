@@ -1,3 +1,8 @@
+**tetra 3.14.51**
+
+     Defconfig changes (turn off some previous changes)
+     Removed Linaro optimizations in Makefile
+
 **tetra 3.14.50**
 
      Defconfig changes (turn off unnecessary stuffs)
